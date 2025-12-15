@@ -4,3 +4,9 @@ let total = 0;
 // Start coding here
 
 console.log(total);
+
+for (let number of numbers){
+    total += number
+}
+
+console.log(total);

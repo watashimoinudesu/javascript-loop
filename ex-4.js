@@ -4,3 +4,10 @@ let newRestaurants = [];
 // Start coding here
 
 console.log(newRestaurants);
+
+for (let restaurant of restaurants){
+    console.log(restaurant);
+    newRestaurants.push(`Restaurant Name: ${restaurant}`);
+}
+
+console.log(newRestaurants);
